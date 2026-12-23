@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "prop-types": "^15.5.10",
-    "ramda": "^0.32.0"
+    "ramda": "^0.33.0"
   },
   "devDependencies": {
     "@babel/cli": "^8.1.8",
